@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="mode-badge" id="modeBadge">🍅 专注时间</div>
+
+    <div class="timer-container">
+      <svg class="progress-ring" width="280" height="280" viewBox="0 0 280 280">
+        <circle class="ring-bg" cx="140" cy="140" r="120"/>
+        <circle class="ring-fg" id="progressRing" cx="140" cy="140" r="120"
+          stroke-dashoffset="0"
+          transform="rotate(-90 140 140)"/>
+      </svg>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+    </div>
+
+    <div class="tomato-count">
+      <span id="tomatoIcons"></span>
+      <span class="count-label">今日完成 <span id="countNum">0</span> 个</span>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-secondary" id="resetBtn" title="重置">↺</button>
+      <button class="btn btn-primary" id="startBtn">开始</button>
+      <button class="btn btn-secondary" id="skipBtn" title="跳过">⏭</button>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
